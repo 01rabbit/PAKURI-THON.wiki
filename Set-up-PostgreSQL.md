@@ -1,4 +1,32 @@
-1. Setup tables
+1. Install PostgreSQL
+
+If you need to install run the command as below:
+
+``` shell
+sudo apt install postgresql -y
+```
+
+You can go ahead to start postgresql in Kali Linux using any of the following commands:
+
+``` shell
+sudo /etc/init.d/postgresql start
+or
+sudo systemctl start postgresql
+```
+
+``` shell
+sudo su - postgres
+[sudo] kali password
+
+postgres=#
+```
+
+``` shell
+postgres=# create role [POSTGRES_USER] with createdb login password '[POSTGRES_USER_PASSWORD]';
+CREATE ROLE
+``` 
+
+2. Setup tables
    1. create table
       1. **t_command_list**
 
