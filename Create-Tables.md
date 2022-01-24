@@ -26,6 +26,7 @@
             osname varchar NULL,
             "timestamp" timestamp NULL;
             CONSTRAINT t_host_list_pk PRIMARY KEY (id)
+        );
         ```
 
     3. **t_port_list**
