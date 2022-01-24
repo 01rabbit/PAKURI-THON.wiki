@@ -35,6 +35,13 @@ cd PAKURI-THON/docker/NextCloud-Docker
 docker-compose up -d
 ```
 
+6. postgres
+
+``` shell
+cd PAKURI-THON/docker/postgres
+docker-compose up -d
+```
+
 _Running Docker commands without Sudo (optional)_
 
 By default, the docker command can only be run by the root user or a user in the docker group that is automatically created during the Docker installation process.
