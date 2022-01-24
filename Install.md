@@ -1,4 +1,3 @@
-# Step 1
 1. Download the Github repository:
 
 ``` shell
