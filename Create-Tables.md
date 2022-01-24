@@ -69,7 +69,7 @@ If you want to use your own database, please create the following table and regi
             port_id int NULL,
             script_id varchar NULL,
             "output" text NULL,
-            "timestamp" timestamp
+            "timestamp" timestamp,
             CONSTRAINT t_vuln_list_pk PRIMARY KEY　(id)
         );
         ```
