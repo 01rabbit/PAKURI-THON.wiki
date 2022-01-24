@@ -12,7 +12,8 @@ git clone https://github.com/01rabbit/PAKURI-THON.git
     [postgresql]
     user = root
     password = password
-    host = localhost:15432
+    host = localhost
+    port = 15432
     database = pakuri
     [nextcloud]
     server = http://YOUR_PAKURI-THON_IP:8080
