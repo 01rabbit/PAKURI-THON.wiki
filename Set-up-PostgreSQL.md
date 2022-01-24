@@ -38,6 +38,11 @@ postgres=# GRANT ALL PRIVILEGES ON DATABASE pakuri to [POSTGRES_USER];
 GRANT
 ```
 
+login created user
+
+``` shell
+psql -u [POSTGRES_USER] -h localhost pakuri
+```
 
 2. Setup tables
    1. create table
