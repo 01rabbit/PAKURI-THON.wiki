@@ -1,3 +1,5 @@
+If you want to use your own database, please create the following table and register the necessary data.
+
 1. create table
     1. **t_command_list**
 
@@ -24,7 +26,7 @@
             target int NULL,
             ostype varchar NULL,
             osname varchar NULL,
-            "timestamp" timestamp NULL;
+            "timestamp" timestamp NULL,
             CONSTRAINT t_host_list_pk PRIMARY KEY (id)
         );
         ```
@@ -68,7 +70,7 @@
             script_id varchar NULL,
             "output" text NULL,
             "timestamp" timestamp
-            CONSTRAINT t_vuln_list_pk PRIMARY KEY(id)
+            CONSTRAINT t_vuln_list_pk PRIMARY KEY　(id)
         );
         ```
 
@@ -82,7 +84,7 @@
             actor varchar NULL,
             message varchar NULL,
             response varchar NULL,
-            CONSTRAINT t_message_list_pk PRIMARY KEY(id)
+            CONSTRAINT t_message_list_pk PRIMARY KEY　(id)
         );
         ```
 
