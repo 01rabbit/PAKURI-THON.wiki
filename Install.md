@@ -29,18 +29,3 @@ git clone https://github.com/01rabbit/PAKURI-THON.git
     listener = pakuri
     port = 8088
      ```
-
-4. Setup PostgreSQL
-
-    1. Create Tabele
-    ``` sql
-    CREATE TABLE t_command_list (
-    	id serial NOT NULL,
-	cmd_name varchar NULL,
-	value varchar NULL,
-	cmd_type varchar NULL,
-	description text NULL,
-	CONSTRAINT t_command_list_pk PRIMARY KEY (id)
-    );
-    ```
-
