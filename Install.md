@@ -10,10 +10,10 @@ git clone https://github.com/01rabbit/PAKURI-THON.git
 
     ``` ini
     [postgresql]
-    user = YOUR_POSTGRESQL_USERNAME
-    password = YOUR_POSTGRESQL_PASSWORD
-    host = localhost
-    database = YOUR_DBNAME
+    user = root
+    password = password
+    host = localhost:15432
+    database = pakuri
     [nextcloud]
     server = http://YOUR_PAKURI-THON_IP:8080
     username = pitto
