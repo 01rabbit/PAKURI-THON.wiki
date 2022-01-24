@@ -21,10 +21,23 @@ sudo su - postgres
 postgres=#
 ```
 
-``` shell
-postgres=# create role [POSTGRES_USER] with createdb login password '[POSTGRES_USER_PASSWORD]';
+``` sql
+postgres=# CREATE USER [POSTGRES_USER] WITH ENCRYPTED PASSWORD '[POSTGRES_USER_PASSWORD]';
 CREATE ROLE
 ``` 
+
+create database
+
+```sql
+postgres=# CREATE DATABASE pakuri
+CREATE DATABASE
+```
+
+```sql
+postgres=# GRANT ALL PRIVILEGES ON DATABASE pakuri to [POSTGRES_USER];
+GRANT
+```
+
 
 2. Setup tables
    1. create table
