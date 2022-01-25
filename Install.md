@@ -1,8 +1,8 @@
 1. Download the Github repository:
 
-``` shell
-git clone https://github.com/01rabbit/PAKURI-THON.git
-```
+    ``` shell
+    git clone https://github.com/01rabbit/PAKURI-THON.git
+    ```
 
 2. Create a `service.ini` file under `PAKURI-THON/`.  
 
@@ -29,4 +29,16 @@ git clone https://github.com/01rabbit/PAKURI-THON.git
     server = https://YOUR_PAKURI-THON_IP:1337
     listener = pakuri
     port = 8088
-     ```
+    ```
+
+3. Install requirements.txt
+
+    ``` shell
+    sudo pipenv install -r requirements.txt
+    ```
+
+    _If the installation of psycopg2 fails, please run the following command._
+
+    ``` shell
+    sudo pipenv install psycopg2-binary
+    ```
