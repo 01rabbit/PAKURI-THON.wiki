@@ -34,7 +34,13 @@
 3. Set up the environment.
 
     ``` shell
-    sudo apt install libpq-dev
     sudo pipenv sync
     ```
 
+    _If the installation of psycopg2 fails, please execute the following command._
+
+    ``` shell
+    sudo apt install libpq-dev
+    ```
+
+    After installing psycopg2, run it again.
