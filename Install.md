@@ -31,14 +31,10 @@
     port = 8088
     ```
 
-3. Install requirements.txt
+3. Set up the environment.
 
     ``` shell
-    sudo pipenv install -r requirements.txt
+    sudo apt install libpq-dev
+    sudo pipenv sync
     ```
 
-    _If the installation of psycopg2 fails, please run the following command._
-
-    ``` shell
-    sudo pipenv install psycopg2-binary
-    ```
