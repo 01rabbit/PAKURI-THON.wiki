@@ -28,12 +28,18 @@ cd webssh
 docker-compose up -d
 ```
     
-5. NextCloud
+5. Mattermost
 
 ``` shell
-cd PAKURI-THON/docker/NextCloud-Docker
+cd PAKURI-THON/docker/
+git clone https://github.com/mattermost/mattermost-docker.git
+cd mattermost-docker
+mkdir -pv ./volumes/app/mattermost/{data,logs,config,plugins,client-plugins}
+chown -R 2000:2000 ./volumes/app/mattermost/
 docker-compose up -d
 ```
+
+Once installation is complete and you have confirmed activation, please access the site with your browser. After registering as an administrator, please create a Bot account, Incoming Webhooks, and Outgoing Webhooks.
 
 6. postgres
 
