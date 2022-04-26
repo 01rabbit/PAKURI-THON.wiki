@@ -30,8 +30,8 @@
     listener = pakuri
     port = 8088
     [mattermost]
-    token = bwru65thuinsxqjg7mex9ugzpw
-    server = http://127.0.0.1:8065
+    server = http://YOUR_PAKURI-THON_IP:8065
+　　　　　　　　webhooks = http://YOUR_PAKURI-THON_IP:8065/hooks/[Create webhooks token]
     ```
 
 3. Set up the environment.
