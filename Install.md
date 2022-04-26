@@ -15,11 +15,6 @@
     host = localhost
     port = 15432
     database = pakuri
-    [nextcloud]
-    server = http://YOUR_PAKURI-THON_IP:8080
-    username = pitto
-    password = SET_YOUR_PASSWORD
-    inforoom = Information
     [webssh]
     username = SET_YOUR_USERNAME
     password = SET_YOUR_PASSWORD(encode base64)
