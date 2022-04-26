@@ -16,6 +16,5 @@ Checking for root access... OK
 Checking docker startup... OK
 Checking for postgres...OK
 Checking for WebSSH...OK
-Checking for NextCloud...OK
 Booting up PAKURI-THON...  >>>>>>>>> done!
 ```
