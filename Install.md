@@ -25,7 +25,6 @@
     listener = pakuri
     port = 8088
     [mattermost]
-    server = http://YOUR_PAKURI-THON_IP:8065
     webhooks = http://YOUR_PAKURI-THON_IP:8065/hooks/[Create webhooks token]
     ```
 
