@@ -36,6 +36,37 @@ git clone https://github.com/mattermost/mattermost-docker.git
 cd mattermost-docker
 mkdir -pv ./volumes/app/mattermost/{data,logs,config,plugins,client-plugins}
 chown -R 2000:2000 ./volumes/app/mattermost/
+```
+
+Edit docker-compose.yml before launching Docker. The edited part is shown below.
+
+``` diff
+PAKURI-THON/docker/mattermost-docker/docker-compose.yml
+
+  app:
+    build:
+      context: app
+      # uncomment following lines for team edition or change UID/GID
+-     # args:
+-     #  - edition=team
++     args:
++      - edition=team
+      restart: unless-stopped
+
+snip
+
+  web:
+    build: web
+    ports:
+-     - "80:8080"
++     - "8065:8080"
+      - "443:8443"
+
+```
+
+After editing, start with docker-compose.
+
+``` shell
 docker-compose up -d
 ```
 
